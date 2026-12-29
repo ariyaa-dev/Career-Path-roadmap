@@ -1,0 +1,6 @@
+{
+  "name": "Pathwork",
+  "description": "Two sequential, beginner-friendly learning roadmaps for Cybersecurity and AI/ML with free resources, milestones, and hands-on projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
